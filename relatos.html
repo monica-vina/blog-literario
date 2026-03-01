@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relatos — Mónica Viña</title>
+    <meta name="description"
+        content="Explora todos los relatos y cuentos de Mónica Viña. Ficción literaria, cuentos fantásticos y relatos íntimos." />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <header class="navbar solid" id="navbar">
+        <div class="container">
+            <div class="navbar__inner">
+                <a href="index.html" class="navbar__logo">
+                    <div class="navbar__logo-circle">MV</div>
+                    <div class="navbar__logo-text">
+                        <span class="navbar__logo-name">Mónica Viña</span>
+                        <span class="navbar__logo-tagline">Cuentos del alma</span>
+                    </div>
+                </a>
+                <nav class="navbar__nav" id="main-nav">
+                    <a href="index.html" class="navbar__link">Inicio</a>
+                    <a href="relatos.html" class="navbar__link active">Relatos</a>
+                    <a href="sobre-mi.html" class="navbar__link">Sobre mí</a>
+                </nav>
+                <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menú">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="library-hero">
+        <div class="container">
+            <span class="section-eyebrow" style="color:var(--color-gold);">✦ Todos los relatos</span>
+            <h1 class="library-hero__title">Biblioteca de historias</h1>
+            <p class="library-hero__sub">Cada relato es un mundo. Elige el tuyo.</p>
+        </div>
+    </section>
+
+    <!-- Relatos + Filtros -->
+    <section class="section section--light">
+        <div class="container">
+
+            <div class="filter-bar fade-up">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="ficcion">Ficción</button>
+                <button class="filter-btn" data-filter="relato">Relato</button>
+            </div>
+
+            <div class="stories-grid">
+
+                <article class="story-card fade-up" data-category="relato">
+                    <div class="story-card__cover">
+                        <img src="assets/images/el-si.png" alt="La tinta que sangra" loading="lazy" />
+                        <div class="story-card__cover-overlay"></div>
+                        <span class="story-card__tag">Relato</span>
+                    </div>
+                    <div class="story-card__body">
+                        <h2 class="story-card__title">Cuando dimos el sí</h2>
+                        <p class="story-card__excerpt">Hay momentos en la vida que se dividen en un antes y un
+							después. A veces no llegan con estruendo, sino con un grito
+							en la calle, con un..</p>
+                        <div class="story-card__footer">
+                            <span class="story-card__meta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>5 min</span>
+                            <a href="relato-el-si.html" class="story-card__read-link">Leer <svg width="14" height="14"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></a>
+                        </div>
+                    </div>
+                </article>
+				
+				<article class="story-card fade-up" data-category="relato">
+                    <div class="story-card__cover">
+                        <img src="assets/images/galletita.png" alt="El último umbral" loading="lazy" />
+                        <div class="story-card__cover-overlay"></div>
+                        <span class="story-card__tag">Relato</span>
+                    </div>
+                    <div class="story-card__body">
+                        <h2 class="story-card__title">La señora de la galletita en el bolsillo</h2>
+                        <p class="story-card__excerpt">Hay historias que no comienzan con un “érase una vez”, sino con una mirada. Con el temblor de alguien que aprendió a desconfiar y el gesto suave de quien se anima a tender la mano igual.
+						Esta es una de esas historias.</p>
+						 <div class="story-card__footer">
+                            <span class="story-card__meta">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                                5 min
+                            </span>
+                            <a href="relato-galletita.html" class="story-card__read-link">Leer <svg width="14" height="14"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="story-card fade-up" data-category="ficcion">
+                    <div class="story-card__cover">
+                        <img src="assets/images/lider.png" alt="Plumas de silencio" loading="lazy" />
+                        <div class="story-card__cover-overlay"></div>
+                        <span class="story-card__tag">Casi Ficción</span>
+                    </div>
+                    <div class="story-card__body">
+                        <h2 class="story-card__title">Rompiendo Líderes</h2>
+                        <p class="story-card__excerpt">Antes de rompernos, muchas veces brillamos.
+							Brillamos tanto que nadie ve el temblor en las manos, ni el
+							nudo en el estómago, ni las...</p>
+                        <div class="story-card__footer">
+                            <span class="story-card__meta"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <polyline points="12 6 12 12 16 14" />
+                                </svg>20 min</span>
+                            <a href="relato-rompiendo-lideres.html" class="story-card__read-link">Leer <svg width="14" height="14"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div>
+                    <div class="footer__brand-name">Mónica Viña</div>
+                    <p class="footer__brand-bio">Cuentos que nacen del alma. Literatura íntima y fantástico cotidiano.
+                    </p>
+                    <div class="footer__socials">
+                        <a href="https://www.instagram.com/mividaenaguasdulces/" class="social-link" aria-label="Instagram"><svg width="16" height="16"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Navegación</div>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="relatos.html">Relatos</a></li>
+                        <li><a href="sobre-mi.html">Sobre mí</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer__col-title">Categorías</div>
+                    <ul class="footer__links">
+                        <li><a href="relatos.html">📖 Ficción</a></li>
+                        <li><a href="relatos.html">🌿 Relatos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© 2026 Mónica Viña. Todos los derechos reservados.</span>
+                <span>Hecho con ♥ y muchas tazas de té</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
